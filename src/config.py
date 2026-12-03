@@ -3,7 +3,7 @@ SEED = VARIANT
 SR = 16000                     
 LANG = "uk"
 STUDENT_ID = "s01"             
-TEST_SPEAKERS = ["s04", "s05"]  
+TEST_SPEAKERS = ["s02", "s05"]  
 ASR_MODELS = ["openai/whisper-base", "openai/whisper-large-v3-turbo",
               "Yehor/w2v-bert-uk"]  
 FT_MODEL = "openai/whisper-base"   
