@@ -1,4 +1,3 @@
-%%writefile src/import_audio.py
 import os, re, sys
 import librosa
 import pandas as pd
@@ -9,16 +8,15 @@ RAW = sys.argv[1] if len(sys.argv) > 1 else "/Volumes/workspace/default/lab5/lab
 
 cmd = pd.read_csv("data/commands.csv").fillna("")
 ctl = pd.read_csv("data/control.csv")
-
 ORDER = [("commands", r) for r in cmd.itertuples()] + \
         [("control", r) for r in ctl.itertuples()]
 
 SPEAKERS = {
-    "s01": ("f", "s01/voice_messages", 40, [(1, 30, 1)]),              
-    "s02": ("m", "s02/voice_messages", 80, [(1, 40, 1), (41, 70, 2)]), 
-    "s03": ("m", "s03", 39, [(1, 21, 1)]),   
-    "s04": ("m", "s04", 37, [(1, 19, 1)]),  
-    "s05": ("f", "s05/voice_messages", 40, [(1, 40, 1)]),      
+    "s01": ("f", "s01/voice_messages", 40, [(1, 30, 1)]),
+    "s02": ("m", "s02/voice_messages", 80, [(1, 40, 1), (41, 70, 2)]),
+    "s03": ("m", "s03", 39, [(1, 21, 1)]),
+    "s04": ("m", "s04", 37, [(1, 19, 1)]),
+    "s05": ("f", "s05/voice_messages", 40, [(1, 40, 1)]),
 }
 
 def sorted_audio(folder):
@@ -32,7 +30,7 @@ def sorted_audio(folder):
 rows = []
 for spk, (gender, sub, expected, rules) in SPEAKERS.items():
     files = sorted_audio(os.path.join(RAW, sub))
-    assert len(files) == expected, f"{spk}: {len(files)} файлів, очікувалось {expected}"
+    assert len(files) == expected, f"{spk}: {len(files)} files, expected {expected}"
     os.makedirs(f"data/audio/{spk}", exist_ok=True)
     for first, last, take in rules:
         for n in range(first, last + 1):
@@ -48,5 +46,6 @@ for spk, (gender, sub, expected, rules) in SPEAKERS.items():
 
 meta = pd.DataFrame(rows)
 meta.to_csv("data/metadata.csv", index=False)
-print(meta.groupby(["speaker", "set", "take"]).size())
-print("Усього записів:", len(meta))
+summary = meta.groupby(["speaker", "set", "take"]).size().rename("recordings").reset_index()
+print(summary.to_string(index=False))
+print(f"Total recordings: {len(meta)}")

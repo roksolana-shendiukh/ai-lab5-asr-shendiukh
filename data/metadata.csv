@@ -1,0 +1,181 @@
+uid,path,speaker,gender,set,intent,phrase_id,take,text,keywords,source
+s01_i01_1_t1,data/audio/s01/s01_i01_1_t1.wav,s01,f,commands,route_hoverla,i01_1,1,Як дійти до вершини Говерли,Говерли,audio_1@03-12-2026_17-45-57.ogg
+s01_i01_2_t1,data/audio/s01/s01_i01_2_t1.wav,s01,f,commands,route_hoverla,i01_2,1,Покажи найкоротший плай на Говерлу,плай;Говерлу,audio_2@03-12-2026_17-46-06.ogg
+s01_i01_3_t1,data/audio/s01/s01_i01_3_t1.wav,s01,f,commands,route_hoverla,i01_3,1,Скільки годин іти на Говерлу,Говерлу,audio_3@03-12-2026_17-46-10.ogg
+s01_i02_1_t1,data/audio/s01/s01_i02_1_t1.wav,s01,f,commands,route_pip_ivan,i02_1,1,Прокладіть маршрут на Піп Іван,Піп Іван,audio_4@03-12-2026_17-46-15.ogg
+s01_i02_2_t1,data/audio/s01/s01_i02_2_t1.wav,s01,f,commands,route_pip_ivan,i02_2,1,Чи можна дійти на Піп Іван за один день,Піп Іван,audio_5@03-12-2026_17-46-20.ogg
+s01_i02_3_t1,data/audio/s01/s01_i02_3_t1.wav,s01,f,commands,route_pip_ivan,i02_3,1,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,audio_6@03-12-2026_17-46-25.ogg
+s01_i03_1_t1,data/audio/s01/s01_i03_1_t1.wav,s01,f,commands,find_trail,i03_1,1,Де починається плай у Верховині,плай,audio_7@03-12-2026_17-46-30.ogg
+s01_i03_2_t1,data/audio/s01/s01_i03_2_t1.wav,s01,f,commands,find_trail,i03_2,1,Чи позначений цей плай фарбою,плай,audio_8@03-12-2026_17-46-36.ogg
+s01_i03_3_t1,data/audio/s01/s01_i03_3_t1.wav,s01,f,commands,find_trail,i03_3,1,Покажи мені плаї поблизу,плаї,audio_9@03-12-2026_17-46-40.ogg
+s01_i04_1_t1,data/audio/s01/s01_i04_1_t1.wav,s01,f,commands,find_hut,i04_1,1,Де найближча колиба для ночівлі,колиба,audio_10@03-12-2026_17-46-45.ogg
+s01_i04_2_t1,data/audio/s01/s01_i04_2_t1.wav,s01,f,commands,find_hut,i04_2,1,Чи можна переночувати в колибі,колибі,audio_11@03-12-2026_17-46-51.ogg
+s01_i04_3_t1,data/audio/s01/s01_i04_3_t1.wav,s01,f,commands,find_hut,i04_3,1,Скільки коштує ночівля в колибі на полонині,колибі;полонині,audio_12@03-12-2026_17-46-57.ogg
+s01_i05_1_t1,data/audio/s01/s01_i05_1_t1.wav,s01,f,commands,go_polonyna,i05_1,1,Як вийти на полонину з Верховини,полонину,audio_13@03-12-2026_17-47-03.ogg
+s01_i05_2_t1,data/audio/s01/s01_i05_2_t1.wav,s01,f,commands,go_polonyna,i05_2,1,Яка полонина тут найкрасивіша,полонина,audio_14@03-12-2026_17-47-09.ogg
+s01_i05_3_t1,data/audio/s01/s01_i05_3_t1.wav,s01,f,commands,go_polonyna,i05_3,1,Чи пасуть зараз вівці на полонині,полонині,audio_15@03-12-2026_17-47-14.ogg
+s01_i06_1_t1,data/audio/s01/s01_i06_1_t1.wav,s01,f,commands,campfire,i06_1,1,Де можна розпалити ватру,ватру,audio_16@03-12-2026_17-47-20.ogg
+s01_i06_2_t1,data/audio/s01/s01_i06_2_t1.wav,s01,f,commands,campfire,i06_2,1,Чи дозволено палити ватру в горах,ватру,audio_17@03-12-2026_17-47-25.ogg
+s01_i06_3_t1,data/audio/s01/s01_i06_3_t1.wav,s01,f,commands,campfire,i06_3,1,Покажи місце для ватри біля колиби,ватри;колиби,audio_18@03-12-2026_17-48-23.ogg
+s01_i07_1_t1,data/audio/s01/s01_i07_1_t1.wav,s01,f,commands,find_guide,i07_1,1,Знайди леґіня для походу в гори,леґіня,audio_19@03-12-2026_17-48-32.ogg
+s01_i07_2_t1,data/audio/s01/s01_i07_2_t1.wav,s01,f,commands,find_guide,i07_2,1,Хочу найняти леґіня провідником,леґіня,audio_20@03-12-2026_17-49-09.ogg
+s01_i07_3_t1,data/audio/s01/s01_i07_3_t1.wav,s01,f,commands,find_guide,i07_3,1,Скільки бере леґінь за похід на Говерлу,леґінь;Говерлу,audio_21@03-12-2026_17-49-13.ogg
+s01_i08_1_t1,data/audio/s01/s01_i08_1_t1.wav,s01,f,commands,stay_host,i08_1,1,Де можна заночувати в ґазди,ґазди,audio_22@03-12-2026_17-49-16.ogg
+s01_i08_2_t1,data/audio/s01/s01_i08_2_t1.wav,s01,f,commands,stay_host,i08_2,1,Подзвони ґазді і запитай про хату,ґазді,audio_23@03-12-2026_17-49-20.ogg
+s01_i08_3_t1,data/audio/s01/s01_i08_3_t1.wav,s01,f,commands,stay_host,i08_3,1,Чи пустить ґазда на ночівлю двох людей,ґазда,audio_24@03-12-2026_17-49-24.ogg
+s01_i09_1_t1,data/audio/s01/s01_i09_1_t1.wav,s01,f,commands,weather,i09_1,1,Яка завтра погода в горах,,audio_25@03-12-2026_17-49-27.ogg
+s01_i09_2_t1,data/audio/s01/s01_i09_2_t1.wav,s01,f,commands,weather,i09_2,1,Чи буде дощ на Говерлі,Говерлі,audio_26@03-12-2026_17-49-30.ogg
+s01_i09_3_t1,data/audio/s01/s01_i09_3_t1.wav,s01,f,commands,weather,i09_3,1,Чи не буде туману вранці,,audio_27@03-12-2026_17-49-33.ogg
+s01_i10_1_t1,data/audio/s01/s01_i10_1_t1.wav,s01,f,commands,emergency,i10_1,1,Виклич гірських рятувальників,,audio_28@03-12-2026_17-49-37.ogg
+s01_i10_2_t1,data/audio/s01/s01_i10_2_t1.wav,s01,f,commands,emergency,i10_2,1,Допоможіть нам вийти з лісу,,audio_29@03-12-2026_17-49-40.ogg
+s01_i10_3_t1,data/audio/s01/s01_i10_3_t1.wav,s01,f,commands,emergency,i10_3,1,Потрібна допомога на плаю біля Говерли,плаю;Говерли,audio_30@03-12-2026_17-49-44.ogg
+s02_i01_1_t1,data/audio/s02/s02_i01_1_t1.wav,s02,m,commands,route_hoverla,i01_1,1,Як дійти до вершини Говерли,Говерли,audio_1@03-12-2026_16-09-00.ogg
+s02_i01_2_t1,data/audio/s02/s02_i01_2_t1.wav,s02,m,commands,route_hoverla,i01_2,1,Покажи найкоротший плай на Говерлу,плай;Говерлу,audio_2@03-12-2026_16-09-19.ogg
+s02_i01_3_t1,data/audio/s02/s02_i01_3_t1.wav,s02,m,commands,route_hoverla,i01_3,1,Скільки годин іти на Говерлу,Говерлу,audio_3@03-12-2026_16-09-23.ogg
+s02_i02_1_t1,data/audio/s02/s02_i02_1_t1.wav,s02,m,commands,route_pip_ivan,i02_1,1,Прокладіть маршрут на Піп Іван,Піп Іван,audio_4@03-12-2026_16-09-35.ogg
+s02_i02_2_t1,data/audio/s02/s02_i02_2_t1.wav,s02,m,commands,route_pip_ivan,i02_2,1,Чи можна дійти на Піп Іван за один день,Піп Іван,audio_5@03-12-2026_16-09-44.ogg
+s02_i02_3_t1,data/audio/s02/s02_i02_3_t1.wav,s02,m,commands,route_pip_ivan,i02_3,1,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,audio_6@03-12-2026_16-09-48.ogg
+s02_i03_1_t1,data/audio/s02/s02_i03_1_t1.wav,s02,m,commands,find_trail,i03_1,1,Де починається плай у Верховині,плай,audio_7@03-12-2026_16-09-55.ogg
+s02_i03_2_t1,data/audio/s02/s02_i03_2_t1.wav,s02,m,commands,find_trail,i03_2,1,Чи позначений цей плай фарбою,плай,audio_8@03-12-2026_16-10-13.ogg
+s02_i03_3_t1,data/audio/s02/s02_i03_3_t1.wav,s02,m,commands,find_trail,i03_3,1,Покажи мені плаї поблизу,плаї,audio_9@03-12-2026_16-10-18.ogg
+s02_i04_1_t1,data/audio/s02/s02_i04_1_t1.wav,s02,m,commands,find_hut,i04_1,1,Де найближча колиба для ночівлі,колиба,audio_10@03-12-2026_16-10-29.ogg
+s02_i04_2_t1,data/audio/s02/s02_i04_2_t1.wav,s02,m,commands,find_hut,i04_2,1,Чи можна переночувати в колибі,колибі,audio_11@03-12-2026_16-10-37.ogg
+s02_i04_3_t1,data/audio/s02/s02_i04_3_t1.wav,s02,m,commands,find_hut,i04_3,1,Скільки коштує ночівля в колибі на полонині,колибі;полонині,audio_12@03-12-2026_16-10-56.ogg
+s02_i05_1_t1,data/audio/s02/s02_i05_1_t1.wav,s02,m,commands,go_polonyna,i05_1,1,Як вийти на полонину з Верховини,полонину,audio_13@03-12-2026_16-11-03.ogg
+s02_i05_2_t1,data/audio/s02/s02_i05_2_t1.wav,s02,m,commands,go_polonyna,i05_2,1,Яка полонина тут найкрасивіша,полонина,audio_14@03-12-2026_16-11-11.ogg
+s02_i05_3_t1,data/audio/s02/s02_i05_3_t1.wav,s02,m,commands,go_polonyna,i05_3,1,Чи пасуть зараз вівці на полонині,полонині,audio_15@03-12-2026_16-11-19.ogg
+s02_i06_1_t1,data/audio/s02/s02_i06_1_t1.wav,s02,m,commands,campfire,i06_1,1,Де можна розпалити ватру,ватру,audio_16@03-12-2026_16-11-26.ogg
+s02_i06_2_t1,data/audio/s02/s02_i06_2_t1.wav,s02,m,commands,campfire,i06_2,1,Чи дозволено палити ватру в горах,ватру,audio_17@03-12-2026_16-11-41.ogg
+s02_i06_3_t1,data/audio/s02/s02_i06_3_t1.wav,s02,m,commands,campfire,i06_3,1,Покажи місце для ватри біля колиби,ватри;колиби,audio_18@03-12-2026_16-11-54.ogg
+s02_i07_1_t1,data/audio/s02/s02_i07_1_t1.wav,s02,m,commands,find_guide,i07_1,1,Знайди леґіня для походу в гори,леґіня,audio_19@03-12-2026_16-12-04.ogg
+s02_i07_2_t1,data/audio/s02/s02_i07_2_t1.wav,s02,m,commands,find_guide,i07_2,1,Хочу найняти леґіня провідником,леґіня,audio_20@03-12-2026_16-12-12.ogg
+s02_i07_3_t1,data/audio/s02/s02_i07_3_t1.wav,s02,m,commands,find_guide,i07_3,1,Скільки бере леґінь за похід на Говерлу,леґінь;Говерлу,audio_21@03-12-2026_16-12-26.ogg
+s02_i08_1_t1,data/audio/s02/s02_i08_1_t1.wav,s02,m,commands,stay_host,i08_1,1,Де можна заночувати в ґазди,ґазди,audio_22@03-12-2026_16-12-36.ogg
+s02_i08_2_t1,data/audio/s02/s02_i08_2_t1.wav,s02,m,commands,stay_host,i08_2,1,Подзвони ґазді і запитай про хату,ґазді,audio_23@03-12-2026_16-12-45.ogg
+s02_i08_3_t1,data/audio/s02/s02_i08_3_t1.wav,s02,m,commands,stay_host,i08_3,1,Чи пустить ґазда на ночівлю двох людей,ґазда,audio_24@03-12-2026_16-12-56.ogg
+s02_i09_1_t1,data/audio/s02/s02_i09_1_t1.wav,s02,m,commands,weather,i09_1,1,Яка завтра погода в горах,,audio_25@03-12-2026_16-13-09.ogg
+s02_i09_2_t1,data/audio/s02/s02_i09_2_t1.wav,s02,m,commands,weather,i09_2,1,Чи буде дощ на Говерлі,Говерлі,audio_26@03-12-2026_16-13-17.ogg
+s02_i09_3_t1,data/audio/s02/s02_i09_3_t1.wav,s02,m,commands,weather,i09_3,1,Чи не буде туману вранці,,audio_27@03-12-2026_16-13-24.ogg
+s02_i10_1_t1,data/audio/s02/s02_i10_1_t1.wav,s02,m,commands,emergency,i10_1,1,Виклич гірських рятувальників,,audio_28@03-12-2026_16-13-38.ogg
+s02_i10_2_t1,data/audio/s02/s02_i10_2_t1.wav,s02,m,commands,emergency,i10_2,1,Допоможіть нам вийти з лісу,,audio_29@03-12-2026_16-13-47.ogg
+s02_i10_3_t1,data/audio/s02/s02_i10_3_t1.wav,s02,m,commands,emergency,i10_3,1,Потрібна допомога на плаю біля Говерли,плаю;Говерли,audio_30@03-12-2026_16-13-58.ogg
+s02_c01_t1,data/audio/s02/s02_c01_t1.wav,s02,m,control,,c01,1,Підкажіть найкоротшу стежку до вершини,,audio_31@03-12-2026_16-14-09.ogg
+s02_c02_t1,data/audio/s02/s02_c02_t1.wav,s02,m,control,,c02,1,Де можна орендувати намет на два дні,,audio_32@03-12-2026_16-14-38.ogg
+s02_c03_t1,data/audio/s02/s02_c03_t1.wav,s02,m,control,,c03,1,Скільки кілометрів до найближчого села,,audio_33@03-12-2026_16-14-47.ogg
+s02_c04_t1,data/audio/s02/s02_c04_t1.wav,s02,m,control,,c04,1,Покажіть на карті джерело питної води,,audio_34@03-12-2026_16-14-55.ogg
+s02_c05_t1,data/audio/s02/s02_c05_t1.wav,s02,m,control,,c05,1,Яка висота цієї гори над рівнем моря,,audio_35@03-12-2026_16-15-04.ogg
+s02_c06_t1,data/audio/s02/s02_c06_t1.wav,s02,m,control,,c06,1,Де найближча зупинка автобуса до Ворохти,,audio_36@03-12-2026_16-15-12.ogg
+s02_c07_t1,data/audio/s02/s02_c07_t1.wav,s02,m,control,,c07,1,Чи потрібен квиток до національного парку,,audio_37@03-12-2026_16-15-20.ogg
+s02_c08_t1,data/audio/s02/s02_c08_t1.wav,s02,m,control,,c08,1,Порадьте легкий маршрут для дітей,,audio_38@03-12-2026_16-15-28.ogg
+s02_c09_t1,data/audio/s02/s02_c09_t1.wav,s02,m,control,,c09,1,Коли сьогодні сідає сонце,,audio_39@03-12-2026_16-15-37.ogg
+s02_c10_t1,data/audio/s02/s02_c10_t1.wav,s02,m,control,,c10,1,Де можна купити воду і хліб,,audio_40@03-12-2026_16-15-47.ogg
+s02_i01_1_t2,data/audio/s02/s02_i01_1_t2.wav,s02,m,commands,route_hoverla,i01_1,2,Як дійти до вершини Говерли,Говерли,audio_41@03-12-2026_16-19-02.ogg
+s02_i01_2_t2,data/audio/s02/s02_i01_2_t2.wav,s02,m,commands,route_hoverla,i01_2,2,Покажи найкоротший плай на Говерлу,плай;Говерлу,audio_42@03-12-2026_16-19-11.ogg
+s02_i01_3_t2,data/audio/s02/s02_i01_3_t2.wav,s02,m,commands,route_hoverla,i01_3,2,Скільки годин іти на Говерлу,Говерлу,audio_43@03-12-2026_16-19-50.ogg
+s02_i02_1_t2,data/audio/s02/s02_i02_1_t2.wav,s02,m,commands,route_pip_ivan,i02_1,2,Прокладіть маршрут на Піп Іван,Піп Іван,audio_44@03-12-2026_16-19-54.ogg
+s02_i02_2_t2,data/audio/s02/s02_i02_2_t2.wav,s02,m,commands,route_pip_ivan,i02_2,2,Чи можна дійти на Піп Іван за один день,Піп Іван,audio_45@03-12-2026_16-19-59.ogg
+s02_i02_3_t2,data/audio/s02/s02_i02_3_t2.wav,s02,m,commands,route_pip_ivan,i02_3,2,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,audio_46@03-12-2026_16-20-10.ogg
+s02_i03_1_t2,data/audio/s02/s02_i03_1_t2.wav,s02,m,commands,find_trail,i03_1,2,Де починається плай у Верховині,плай,audio_47@03-12-2026_16-20-14.ogg
+s02_i03_2_t2,data/audio/s02/s02_i03_2_t2.wav,s02,m,commands,find_trail,i03_2,2,Чи позначений цей плай фарбою,плай,audio_48@03-12-2026_16-20-18.ogg
+s02_i03_3_t2,data/audio/s02/s02_i03_3_t2.wav,s02,m,commands,find_trail,i03_3,2,Покажи мені плаї поблизу,плаї,audio_49@03-12-2026_16-20-22.ogg
+s02_i04_1_t2,data/audio/s02/s02_i04_1_t2.wav,s02,m,commands,find_hut,i04_1,2,Де найближча колиба для ночівлі,колиба,audio_50@03-12-2026_16-20-25.ogg
+s02_i04_2_t2,data/audio/s02/s02_i04_2_t2.wav,s02,m,commands,find_hut,i04_2,2,Чи можна переночувати в колибі,колибі,audio_51@03-12-2026_16-20-29.ogg
+s02_i04_3_t2,data/audio/s02/s02_i04_3_t2.wav,s02,m,commands,find_hut,i04_3,2,Скільки коштує ночівля в колибі на полонині,колибі;полонині,audio_52@03-12-2026_16-20-34.ogg
+s02_i05_1_t2,data/audio/s02/s02_i05_1_t2.wav,s02,m,commands,go_polonyna,i05_1,2,Як вийти на полонину з Верховини,полонину,audio_53@03-12-2026_16-20-38.ogg
+s02_i05_2_t2,data/audio/s02/s02_i05_2_t2.wav,s02,m,commands,go_polonyna,i05_2,2,Яка полонина тут найкрасивіша,полонина,audio_54@03-12-2026_16-20-41.ogg
+s02_i05_3_t2,data/audio/s02/s02_i05_3_t2.wav,s02,m,commands,go_polonyna,i05_3,2,Чи пасуть зараз вівці на полонині,полонині,audio_55@03-12-2026_16-20-56.ogg
+s02_i06_1_t2,data/audio/s02/s02_i06_1_t2.wav,s02,m,commands,campfire,i06_1,2,Де можна розпалити ватру,ватру,audio_56@03-12-2026_16-21-05.ogg
+s02_i06_2_t2,data/audio/s02/s02_i06_2_t2.wav,s02,m,commands,campfire,i06_2,2,Чи дозволено палити ватру в горах,ватру,audio_57@03-12-2026_16-21-09.ogg
+s02_i06_3_t2,data/audio/s02/s02_i06_3_t2.wav,s02,m,commands,campfire,i06_3,2,Покажи місце для ватри біля колиби,ватри;колиби,audio_58@03-12-2026_16-21-12.ogg
+s02_i07_1_t2,data/audio/s02/s02_i07_1_t2.wav,s02,m,commands,find_guide,i07_1,2,Знайди леґіня для походу в гори,леґіня,audio_59@03-12-2026_16-21-16.ogg
+s02_i07_2_t2,data/audio/s02/s02_i07_2_t2.wav,s02,m,commands,find_guide,i07_2,2,Хочу найняти леґіня провідником,леґіня,audio_60@03-12-2026_16-21-20.ogg
+s02_i07_3_t2,data/audio/s02/s02_i07_3_t2.wav,s02,m,commands,find_guide,i07_3,2,Скільки бере леґінь за похід на Говерлу,леґінь;Говерлу,audio_61@03-12-2026_16-22-04.ogg
+s02_i08_1_t2,data/audio/s02/s02_i08_1_t2.wav,s02,m,commands,stay_host,i08_1,2,Де можна заночувати в ґазди,ґазди,audio_62@03-12-2026_16-22-08.ogg
+s02_i08_2_t2,data/audio/s02/s02_i08_2_t2.wav,s02,m,commands,stay_host,i08_2,2,Подзвони ґазді і запитай про хату,ґазді,audio_63@03-12-2026_16-22-12.ogg
+s02_i08_3_t2,data/audio/s02/s02_i08_3_t2.wav,s02,m,commands,stay_host,i08_3,2,Чи пустить ґазда на ночівлю двох людей,ґазда,audio_64@03-12-2026_16-22-17.ogg
+s02_i09_1_t2,data/audio/s02/s02_i09_1_t2.wav,s02,m,commands,weather,i09_1,2,Яка завтра погода в горах,,audio_65@03-12-2026_16-22-20.ogg
+s02_i09_2_t2,data/audio/s02/s02_i09_2_t2.wav,s02,m,commands,weather,i09_2,2,Чи буде дощ на Говерлі,Говерлі,audio_66@03-12-2026_16-22-24.ogg
+s02_i09_3_t2,data/audio/s02/s02_i09_3_t2.wav,s02,m,commands,weather,i09_3,2,Чи не буде туману вранці,,audio_67@03-12-2026_16-22-28.ogg
+s02_i10_1_t2,data/audio/s02/s02_i10_1_t2.wav,s02,m,commands,emergency,i10_1,2,Виклич гірських рятувальників,,audio_68@03-12-2026_16-22-32.ogg
+s02_i10_2_t2,data/audio/s02/s02_i10_2_t2.wav,s02,m,commands,emergency,i10_2,2,Допоможіть нам вийти з лісу,,audio_69@03-12-2026_16-22-36.ogg
+s02_i10_3_t2,data/audio/s02/s02_i10_3_t2.wav,s02,m,commands,emergency,i10_3,2,Потрібна допомога на плаю біля Говерли,плаю;Говерли,audio_70@03-12-2026_16-22-41.ogg
+s03_i01_1_t1,data/audio/s03/s03_i01_1_t1.wav,s03,m,commands,route_hoverla,i01_1,1,Як дійти до вершини Говерли,Говерли,WhatsApp Ptt 2026-12-03 at 16.07.42.ogg
+s03_i01_2_t1,data/audio/s03/s03_i01_2_t1.wav,s03,m,commands,route_hoverla,i01_2,1,Покажи найкоротший плай на Говерлу,плай;Говерлу,WhatsApp Ptt 2026-12-03 at 16.07.57.ogg
+s03_i01_3_t1,data/audio/s03/s03_i01_3_t1.wav,s03,m,commands,route_hoverla,i01_3,1,Скільки годин іти на Говерлу,Говерлу,WhatsApp Ptt 2026-12-03 at 16.08.07.ogg
+s03_i02_1_t1,data/audio/s03/s03_i02_1_t1.wav,s03,m,commands,route_pip_ivan,i02_1,1,Прокладіть маршрут на Піп Іван,Піп Іван,WhatsApp Ptt 2026-12-03 at 16.08.35.ogg
+s03_i02_2_t1,data/audio/s03/s03_i02_2_t1.wav,s03,m,commands,route_pip_ivan,i02_2,1,Чи можна дійти на Піп Іван за один день,Піп Іван,WhatsApp Ptt 2026-12-03 at 16.08.56.ogg
+s03_i02_3_t1,data/audio/s03/s03_i02_3_t1.wav,s03,m,commands,route_pip_ivan,i02_3,1,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,WhatsApp Ptt 2026-12-03 at 16.09.14.ogg
+s03_i03_1_t1,data/audio/s03/s03_i03_1_t1.wav,s03,m,commands,find_trail,i03_1,1,Де починається плай у Верховині,плай,WhatsApp Ptt 2026-12-03 at 16.09.34.ogg
+s03_i03_2_t1,data/audio/s03/s03_i03_2_t1.wav,s03,m,commands,find_trail,i03_2,1,Чи позначений цей плай фарбою,плай,WhatsApp Ptt 2026-12-03 at 16.10.07.ogg
+s03_i03_3_t1,data/audio/s03/s03_i03_3_t1.wav,s03,m,commands,find_trail,i03_3,1,Покажи мені плаї поблизу,плаї,WhatsApp Ptt 2026-12-03 at 16.10.18.ogg
+s03_i04_1_t1,data/audio/s03/s03_i04_1_t1.wav,s03,m,commands,find_hut,i04_1,1,Де найближча колиба для ночівлі,колиба,WhatsApp Ptt 2026-12-03 at 16.10.43.ogg
+s03_i04_2_t1,data/audio/s03/s03_i04_2_t1.wav,s03,m,commands,find_hut,i04_2,1,Чи можна переночувати в колибі,колибі,WhatsApp Ptt 2026-12-03 at 16.10.59.ogg
+s03_i04_3_t1,data/audio/s03/s03_i04_3_t1.wav,s03,m,commands,find_hut,i04_3,1,Скільки коштує ночівля в колибі на полонині,колибі;полонині,WhatsApp Ptt 2026-12-03 at 16.11.12.ogg
+s03_i05_1_t1,data/audio/s03/s03_i05_1_t1.wav,s03,m,commands,go_polonyna,i05_1,1,Як вийти на полонину з Верховини,полонину,WhatsApp Ptt 2026-12-03 at 16.11.23.ogg
+s03_i05_2_t1,data/audio/s03/s03_i05_2_t1.wav,s03,m,commands,go_polonyna,i05_2,1,Яка полонина тут найкрасивіша,полонина,WhatsApp Ptt 2026-12-03 at 16.11.37.ogg
+s03_i05_3_t1,data/audio/s03/s03_i05_3_t1.wav,s03,m,commands,go_polonyna,i05_3,1,Чи пасуть зараз вівці на полонині,полонині,WhatsApp Ptt 2026-12-03 at 16.11.56.ogg
+s03_i06_1_t1,data/audio/s03/s03_i06_1_t1.wav,s03,m,commands,campfire,i06_1,1,Де можна розпалити ватру,ватру,WhatsApp Ptt 2026-12-03 at 16.12.13.ogg
+s03_i06_2_t1,data/audio/s03/s03_i06_2_t1.wav,s03,m,commands,campfire,i06_2,1,Чи дозволено палити ватру в горах,ватру,WhatsApp Ptt 2026-12-03 at 16.12.30.ogg
+s03_i06_3_t1,data/audio/s03/s03_i06_3_t1.wav,s03,m,commands,campfire,i06_3,1,Покажи місце для ватри біля колиби,ватри;колиби,WhatsApp Ptt 2026-12-03 at 16.12.42.ogg
+s03_i07_1_t1,data/audio/s03/s03_i07_1_t1.wav,s03,m,commands,find_guide,i07_1,1,Знайди леґіня для походу в гори,леґіня,WhatsApp Ptt 2026-12-03 at 16.13.06.ogg
+s03_i07_2_t1,data/audio/s03/s03_i07_2_t1.wav,s03,m,commands,find_guide,i07_2,1,Хочу найняти леґіня провідником,леґіня,WhatsApp Ptt 2026-12-03 at 16.13.20.ogg
+s03_i07_3_t1,data/audio/s03/s03_i07_3_t1.wav,s03,m,commands,find_guide,i07_3,1,Скільки бере леґінь за похід на Говерлу,леґінь;Говерлу,WhatsApp Ptt 2026-12-03 at 16.13.35.ogg
+s04_i01_1_t1,data/audio/s04/s04_i01_1_t1.wav,s04,m,commands,route_hoverla,i01_1,1,Як дійти до вершини Говерли,Говерли,WhatsApp Ptt 2026-12-03 at 16.05.20.ogg
+s04_i01_2_t1,data/audio/s04/s04_i01_2_t1.wav,s04,m,commands,route_hoverla,i01_2,1,Покажи найкоротший плай на Говерлу,плай;Говерлу,WhatsApp Ptt 2026-12-03 at 16.05.25.ogg
+s04_i01_3_t1,data/audio/s04/s04_i01_3_t1.wav,s04,m,commands,route_hoverla,i01_3,1,Скільки годин іти на Говерлу,Говерлу,WhatsApp Ptt 2026-12-03 at 16.05.32.ogg
+s04_i02_1_t1,data/audio/s04/s04_i02_1_t1.wav,s04,m,commands,route_pip_ivan,i02_1,1,Прокладіть маршрут на Піп Іван,Піп Іван,WhatsApp Ptt 2026-12-03 at 16.05.36.ogg
+s04_i02_2_t1,data/audio/s04/s04_i02_2_t1.wav,s04,m,commands,route_pip_ivan,i02_2,1,Чи можна дійти на Піп Іван за один день,Піп Іван,WhatsApp Ptt 2026-12-03 at 16.05.43.ogg
+s04_i02_3_t1,data/audio/s04/s04_i02_3_t1.wav,s04,m,commands,route_pip_ivan,i02_3,1,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,WhatsApp Ptt 2026-12-03 at 16.05.56.ogg
+s04_i03_1_t1,data/audio/s04/s04_i03_1_t1.wav,s04,m,commands,find_trail,i03_1,1,Де починається плай у Верховині,плай,WhatsApp Ptt 2026-12-03 at 16.06.01.ogg
+s04_i03_2_t1,data/audio/s04/s04_i03_2_t1.wav,s04,m,commands,find_trail,i03_2,1,Чи позначений цей плай фарбою,плай,WhatsApp Ptt 2026-12-03 at 16.06.06.ogg
+s04_i03_3_t1,data/audio/s04/s04_i03_3_t1.wav,s04,m,commands,find_trail,i03_3,1,Покажи мені плаї поблизу,плаї,WhatsApp Ptt 2026-12-03 at 16.06.10.ogg
+s04_i04_1_t1,data/audio/s04/s04_i04_1_t1.wav,s04,m,commands,find_hut,i04_1,1,Де найближча колиба для ночівлі,колиба,WhatsApp Ptt 2026-12-03 at 16.06.17.ogg
+s04_i04_2_t1,data/audio/s04/s04_i04_2_t1.wav,s04,m,commands,find_hut,i04_2,1,Чи можна переночувати в колибі,колибі,WhatsApp Ptt 2026-12-03 at 16.06.23.ogg
+s04_i04_3_t1,data/audio/s04/s04_i04_3_t1.wav,s04,m,commands,find_hut,i04_3,1,Скільки коштує ночівля в колибі на полонині,колибі;полонині,WhatsApp Ptt 2026-12-03 at 16.06.29.ogg
+s04_i05_1_t1,data/audio/s04/s04_i05_1_t1.wav,s04,m,commands,go_polonyna,i05_1,1,Як вийти на полонину з Верховини,полонину,WhatsApp Ptt 2026-12-03 at 16.06.34.ogg
+s04_i05_2_t1,data/audio/s04/s04_i05_2_t1.wav,s04,m,commands,go_polonyna,i05_2,1,Яка полонина тут найкрасивіша,полонина,WhatsApp Ptt 2026-12-03 at 16.06.42.ogg
+s04_i05_3_t1,data/audio/s04/s04_i05_3_t1.wav,s04,m,commands,go_polonyna,i05_3,1,Чи пасуть зараз вівці на полонині,полонині,WhatsApp Ptt 2026-12-03 at 16.06.46.ogg
+s04_i06_1_t1,data/audio/s04/s04_i06_1_t1.wav,s04,m,commands,campfire,i06_1,1,Де можна розпалити ватру,ватру,WhatsApp Ptt 2026-12-03 at 16.06.50.ogg
+s04_i06_2_t1,data/audio/s04/s04_i06_2_t1.wav,s04,m,commands,campfire,i06_2,1,Чи дозволено палити ватру в горах,ватру,WhatsApp Ptt 2026-12-03 at 16.06.54.ogg
+s04_i06_3_t1,data/audio/s04/s04_i06_3_t1.wav,s04,m,commands,campfire,i06_3,1,Покажи місце для ватри біля колиби,ватри;колиби,WhatsApp Ptt 2026-12-03 at 16.06.59.ogg
+s04_i07_1_t1,data/audio/s04/s04_i07_1_t1.wav,s04,m,commands,find_guide,i07_1,1,Знайди леґіня для походу в гори,леґіня,WhatsApp Ptt 2026-12-03 at 16.07.05.ogg
+s05_i01_1_t1,data/audio/s05/s05_i01_1_t1.wav,s05,f,commands,route_hoverla,i01_1,1,Як дійти до вершини Говерли,Говерли,audio_1@03-12-2026_18-53-56.ogg
+s05_i01_2_t1,data/audio/s05/s05_i01_2_t1.wav,s05,f,commands,route_hoverla,i01_2,1,Покажи найкоротший плай на Говерлу,плай;Говерлу,audio_2@03-12-2026_18-53-56.ogg
+s05_i01_3_t1,data/audio/s05/s05_i01_3_t1.wav,s05,f,commands,route_hoverla,i01_3,1,Скільки годин іти на Говерлу,Говерлу,audio_3@03-12-2026_18-53-56.ogg
+s05_i02_1_t1,data/audio/s05/s05_i02_1_t1.wav,s05,f,commands,route_pip_ivan,i02_1,1,Прокладіть маршрут на Піп Іван,Піп Іван,audio_4@03-12-2026_18-53-56.ogg
+s05_i02_2_t1,data/audio/s05/s05_i02_2_t1.wav,s05,f,commands,route_pip_ivan,i02_2,1,Чи можна дійти на Піп Іван за один день,Піп Іван,audio_5@03-12-2026_18-53-56.ogg
+s05_i02_3_t1,data/audio/s05/s05_i02_3_t1.wav,s05,f,commands,route_pip_ivan,i02_3,1,Який плай веде від Говерли на Піп Іван,плай;Говерли;Піп Іван,audio_6@03-12-2026_18-53-56.ogg
+s05_i03_1_t1,data/audio/s05/s05_i03_1_t1.wav,s05,f,commands,find_trail,i03_1,1,Де починається плай у Верховині,плай,audio_7@03-12-2026_18-53-56.ogg
+s05_i03_2_t1,data/audio/s05/s05_i03_2_t1.wav,s05,f,commands,find_trail,i03_2,1,Чи позначений цей плай фарбою,плай,audio_8@03-12-2026_18-53-56.ogg
+s05_i03_3_t1,data/audio/s05/s05_i03_3_t1.wav,s05,f,commands,find_trail,i03_3,1,Покажи мені плаї поблизу,плаї,audio_9@03-12-2026_18-53-56.ogg
+s05_i04_1_t1,data/audio/s05/s05_i04_1_t1.wav,s05,f,commands,find_hut,i04_1,1,Де найближча колиба для ночівлі,колиба,audio_10@03-12-2026_18-53-56.ogg
+s05_i04_2_t1,data/audio/s05/s05_i04_2_t1.wav,s05,f,commands,find_hut,i04_2,1,Чи можна переночувати в колибі,колибі,audio_11@03-12-2026_18-53-56.ogg
+s05_i04_3_t1,data/audio/s05/s05_i04_3_t1.wav,s05,f,commands,find_hut,i04_3,1,Скільки коштує ночівля в колибі на полонині,колибі;полонині,audio_12@03-12-2026_18-53-56.ogg
+s05_i05_1_t1,data/audio/s05/s05_i05_1_t1.wav,s05,f,commands,go_polonyna,i05_1,1,Як вийти на полонину з Верховини,полонину,audio_13@03-12-2026_18-53-56.ogg
+s05_i05_2_t1,data/audio/s05/s05_i05_2_t1.wav,s05,f,commands,go_polonyna,i05_2,1,Яка полонина тут найкрасивіша,полонина,audio_14@03-12-2026_18-53-56.ogg
+s05_i05_3_t1,data/audio/s05/s05_i05_3_t1.wav,s05,f,commands,go_polonyna,i05_3,1,Чи пасуть зараз вівці на полонині,полонині,audio_15@03-12-2026_18-53-56.ogg
+s05_i06_1_t1,data/audio/s05/s05_i06_1_t1.wav,s05,f,commands,campfire,i06_1,1,Де можна розпалити ватру,ватру,audio_16@03-12-2026_18-53-56.ogg
+s05_i06_2_t1,data/audio/s05/s05_i06_2_t1.wav,s05,f,commands,campfire,i06_2,1,Чи дозволено палити ватру в горах,ватру,audio_17@03-12-2026_18-53-56.ogg
+s05_i06_3_t1,data/audio/s05/s05_i06_3_t1.wav,s05,f,commands,campfire,i06_3,1,Покажи місце для ватри біля колиби,ватри;колиби,audio_18@03-12-2026_18-53-56.ogg
+s05_i07_1_t1,data/audio/s05/s05_i07_1_t1.wav,s05,f,commands,find_guide,i07_1,1,Знайди леґіня для походу в гори,леґіня,audio_19@03-12-2026_18-53-56.ogg
+s05_i07_2_t1,data/audio/s05/s05_i07_2_t1.wav,s05,f,commands,find_guide,i07_2,1,Хочу найняти леґіня провідником,леґіня,audio_20@03-12-2026_18-53-56.ogg
+s05_i07_3_t1,data/audio/s05/s05_i07_3_t1.wav,s05,f,commands,find_guide,i07_3,1,Скільки бере леґінь за похід на Говерлу,леґінь;Говерлу,audio_21@03-12-2026_18-53-56.ogg
+s05_i08_1_t1,data/audio/s05/s05_i08_1_t1.wav,s05,f,commands,stay_host,i08_1,1,Де можна заночувати в ґазди,ґазди,audio_22@03-12-2026_18-53-56.ogg
+s05_i08_2_t1,data/audio/s05/s05_i08_2_t1.wav,s05,f,commands,stay_host,i08_2,1,Подзвони ґазді і запитай про хату,ґазді,audio_23@03-12-2026_18-53-56.ogg
+s05_i08_3_t1,data/audio/s05/s05_i08_3_t1.wav,s05,f,commands,stay_host,i08_3,1,Чи пустить ґазда на ночівлю двох людей,ґазда,audio_24@03-12-2026_18-53-56.ogg
+s05_i09_1_t1,data/audio/s05/s05_i09_1_t1.wav,s05,f,commands,weather,i09_1,1,Яка завтра погода в горах,,audio_25@03-12-2026_18-53-56.ogg
+s05_i09_2_t1,data/audio/s05/s05_i09_2_t1.wav,s05,f,commands,weather,i09_2,1,Чи буде дощ на Говерлі,Говерлі,audio_26@03-12-2026_18-53-56.ogg
+s05_i09_3_t1,data/audio/s05/s05_i09_3_t1.wav,s05,f,commands,weather,i09_3,1,Чи не буде туману вранці,,audio_27@03-12-2026_18-53-56.ogg
+s05_i10_1_t1,data/audio/s05/s05_i10_1_t1.wav,s05,f,commands,emergency,i10_1,1,Виклич гірських рятувальників,,audio_28@03-12-2026_18-53-56.ogg
+s05_i10_2_t1,data/audio/s05/s05_i10_2_t1.wav,s05,f,commands,emergency,i10_2,1,Допоможіть нам вийти з лісу,,audio_29@03-12-2026_18-53-56.ogg
+s05_i10_3_t1,data/audio/s05/s05_i10_3_t1.wav,s05,f,commands,emergency,i10_3,1,Потрібна допомога на плаю біля Говерли,плаю;Говерли,audio_30@03-12-2026_18-53-56.ogg
+s05_c01_t1,data/audio/s05/s05_c01_t1.wav,s05,f,control,,c01,1,Підкажіть найкоротшу стежку до вершини,,audio_31@03-12-2026_18-53-56.ogg
+s05_c02_t1,data/audio/s05/s05_c02_t1.wav,s05,f,control,,c02,1,Де можна орендувати намет на два дні,,audio_32@03-12-2026_18-53-56.ogg
+s05_c03_t1,data/audio/s05/s05_c03_t1.wav,s05,f,control,,c03,1,Скільки кілометрів до найближчого села,,audio_33@03-12-2026_18-53-56.ogg
+s05_c04_t1,data/audio/s05/s05_c04_t1.wav,s05,f,control,,c04,1,Покажіть на карті джерело питної води,,audio_34@03-12-2026_18-53-56.ogg
+s05_c05_t1,data/audio/s05/s05_c05_t1.wav,s05,f,control,,c05,1,Яка висота цієї гори над рівнем моря,,audio_35@03-12-2026_18-53-56.ogg
+s05_c06_t1,data/audio/s05/s05_c06_t1.wav,s05,f,control,,c06,1,Де найближча зупинка автобуса до Ворохти,,audio_36@03-12-2026_18-53-56.ogg
+s05_c07_t1,data/audio/s05/s05_c07_t1.wav,s05,f,control,,c07,1,Чи потрібен квиток до національного парку,,audio_37@03-12-2026_18-53-56.ogg
+s05_c08_t1,data/audio/s05/s05_c08_t1.wav,s05,f,control,,c08,1,Порадьте легкий маршрут для дітей,,audio_38@03-12-2026_18-53-56.ogg
+s05_c09_t1,data/audio/s05/s05_c09_t1.wav,s05,f,control,,c09,1,Коли сьогодні сідає сонце,,audio_39@03-12-2026_18-53-56.ogg
+s05_c10_t1,data/audio/s05/s05_c10_t1.wav,s05,f,control,,c10,1,Де можна купити воду і хліб,,audio_40@03-12-2026_18-53-56.ogg
