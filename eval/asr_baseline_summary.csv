@@ -1,0 +1,4 @@
+system,WER,CER,KWR,RTF,S,D,I
+whisper-base,0.608,0.207,0.212,0.639,244,37,18
+whisper-large-v3-turbo,0.152,0.04,0.626,10.139,61,8,6
+w2v-bert-uk,0.187,0.038,0.626,0.949,66,15,11
