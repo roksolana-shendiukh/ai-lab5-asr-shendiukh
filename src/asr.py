@@ -17,7 +17,7 @@ def make_prompt():
 def load_asr(name, prompt=None, num_beams=1):
     if "whisper" in name.lower():
         proc = WhisperProcessor.from_pretrained(name)
-        model = WhisperForConditionalGeneration.from_pretrained(name).to(DEV).eval()
+        model = WhisperForConditionalGeneration.from_pretrained(name).float().to(DEV).eval()
         p_ids = None
         if prompt:
             p_ids = proc.get_prompt_ids(prompt, return_tensors="pt").to(DEV)
@@ -43,6 +43,7 @@ def load_asr(name, prompt=None, num_beams=1):
         run = lambda audio: pipe({"raw": audio, "sampling_rate": SR})["text"]
     else:
         pipe = pipeline("automatic-speech-recognition", model=name, device=DEV)
+        pipe.model.float()
         run = lambda audio: pipe({"raw": audio, "sampling_rate": SR})["text"]
 
     def transcribe(path):
