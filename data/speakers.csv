@@ -1,0 +1,6 @@
+speaker,gender,age_group,region,device,role
+s01,f,18-25,—,smartphone (Telegram),train (student)
+s02,m,18-25,—,smartphone (Telegram),test
+s03,m,40-60,—,smartphone (WhatsApp),train
+s04,m,18-25,—,smartphone (WhatsApp),train
+s05,f,40-60,—,smartphone (Telegram),test
