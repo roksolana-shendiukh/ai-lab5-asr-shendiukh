@@ -57,7 +57,7 @@ fig.colorbar(img, ax=ax, format="%+.0f dB")
 plt.savefig("reports/figures/02_spectrogram.png", dpi=150)
 plt.close()
 
-pair = [ds[(ds.speaker == s) & (ds.phrase_id == mine.phrase_id)].iloc[0] for s in ["s01", "s03"]]
+pair = [ds[(ds.speaker == s) & (ds.phrase_id == mine.phrase_id)].iloc[0] for s in ["s01", "s04"]]
 fig, ax = plt.subplots(2, 2, figsize=(12, 5))
 for col, rec in enumerate(pair):
     img = plot_wave_mel(rec, ax[0, col], ax[1, col])

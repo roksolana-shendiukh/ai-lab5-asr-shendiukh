@@ -81,7 +81,19 @@ Consent (each speaker agreed to this text):
 
 ## Forecast
 
-_To be completed in step 3._
+Recorded before step 4 (baseline evaluation).
+
+1. **Expected WER:** whisper-base 50–70 %, whisper-large-v3-turbo 15–30 %,
+   w2v-bert-uk 20–35 %. whisper-base is small and weak on Ukrainian; large-v3-turbo
+   has a much larger encoder; w2v-bert-uk is trained on Ukrainian but has no language
+   model and may misspell rare dialect words.
+2. **Hardest keywords:** «ґазда» and «леґінь» (rare words, the letter ґ is likely to be
+   written as г), «Піп Іван» (two words, «піп» may be recognised as a common word or merged).
+3. **Test speaker with higher WER:** s05 — clipping in 10 of 40 recordings, a wide SNR
+   range, and only one female speaker (s01) in the training set.
+4. **Effect of fine-tuning:** a moderate improvement of whisper-base, about 10–20 pp WER,
+   mostly on keyword spelling; the encoder is frozen and the training set is very small
+   (65 recordings, 2.6 min of speech).
 
 ## Error analysis and conclusions
 
