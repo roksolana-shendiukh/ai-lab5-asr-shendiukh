@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate
+librosa
+soundfile
+sounddevice
+jiwer
+pandas
+matplotlib
+scikit-learn
+gradio
