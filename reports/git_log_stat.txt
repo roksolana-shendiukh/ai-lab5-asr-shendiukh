@@ -314,3 +314,23 @@ Date:   04.12.2026 06:41
  reports/figures/uml_components.png | Bin 0 -> 91558 bytes
  reports/figures/uml_sequence.png   | Bin 0 -> 50626 bytes
  4 files changed, 141 insertions(+)
+
+commit e9950fcce9c9bc9ae7f52e38326ca98ecdeee06f
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:43
+
+    docs(step-10): add UML diagrams and commit history
+
+ src/git_timeline.py | 27 +++++++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit 216019632772f959a92094f8180db76ea7c5f9fe
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:44
+
+    docs(step-10): add UML diagrams and commit history
+
+ reports/figures/09_git_timeline.png | Bin 0 -> 55316 bytes
+ reports/git_history.txt             |  32 ++++
+ reports/git_log_stat.txt            | 316 ++++++++++++++++++++++++++++++++++++
+ 3 files changed, 348 insertions(+)

@@ -29,4 +29,6 @@ f6c5391 2026-12-04 06:17 +  1019 min feat: add Gradio demo app
 cecf054 2026-12-04 06:35 +  1038 min feat(step-8): add intent classifier and demo app
 1354e06 2026-12-04 06:36 +  1038 min docs(step-9): add error analysis and conclusions
 182447b 2026-12-04 06:41 +  1043 min docs: add UML component and sequence diagrams
-Total duration: 17.4 h, commits: 31
+e9950fc 2026-12-04 06:43 +  1046 min docs(step-10): add UML diagrams and commit history
+2160196 2026-12-04 06:44 +  1046 min docs(step-10): add UML diagrams and commit history
+Total duration: 17.4 h, commits: 33
