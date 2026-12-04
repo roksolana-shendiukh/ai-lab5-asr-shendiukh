@@ -1,0 +1,4 @@
+Voice command,Recognised text,Intent,App response,timestamp
+.gradio/flagged/Voice command/8cf832169a3a4d1c0963/audio.wav,Скільки годин іти на Говерлу,route_hoverla (p = 0.72),"Маршрут на Говерлу: старт від бази Заросляк, позначений плай веде до вершини.
+
+ASR: 1.44 s (RTF 0.39), intent: 1 ms",2026-12-04 06:20:54.560615
