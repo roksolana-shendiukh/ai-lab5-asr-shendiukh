@@ -97,7 +97,61 @@ Recorded before step 4 (baseline evaluation).
 
 ## Error analysis and conclusions
 
-_To be completed in step 9._
+### Three errors of the fine-tuned system
+
+**1. s02_i03_2_t1** (intent: find_trail → unknown)
+- Reference: Чи позначений цей плай фарбою
+- whisper-base: Чипо значеней цей плай файдомир.
+- Fine-tuned: Чи пустить найкрасивіша плай фармю
+- What is heard: fast and quiet speech (1.98 s for 5 words, peak amplitude 0.22).
+- Cause: hallucination of the fine-tuned decoder. The base model heard the beginning
+  almost correctly, but the fine-tuned model replaced it with fragments of other
+  training phrases («Чи пустить» from i08_3, «найкрасивіша» from i05_2).
+- Fix: speed and volume augmentation of training recordings (0.9/1.1, ±6 dB),
+  loudness normalisation before ASR, early stopping at an earlier epoch.
+
+**2. s02_i10_3_t1** (intent: emergency → unknown)
+- Reference: Потрібна допомога на плаю біля Говерли
+- whisper-base: Потім надупомога нампла як бідео вверли.
+- Fine-tuned: Подзвідно до полонина плайок біля Говерли
+- What is heard: quiet recording (peak 0.22), the beginning of the phrase is unclear.
+- Cause: the rare form «плаю» (one phrase in the scenario) and an unclear beginning;
+  the fine-tuned model recognised «біля Говерли» but filled the start with familiar
+  training fragments («Подзвони», «полонина»).
+- Fix: more varied phrases with all keyword forms in the scenario; unfreezing the
+  encoder so that the acoustic representation adapts to new voices.
+
+**3. s02_i07_1_t2** (intent: find_guide → unknown)
+- Reference: Знайди леґіня для походу в гори
+- whisper-base: Найдилагіння для походу вора.
+- Fine-tuned: Чи найближча для походу в гори
+- What is heard: very fast second take (1.51 s for 6 words), «з» at the start is barely audible.
+- Cause: unknown word «леґіня» in fast speech; the fine-tuned model lost the keyword
+  and inserted «Чи найближча» from i04_1, so the classifier had no keyword for find_guide.
+- Fix: speed augmentation and more training examples of the word «леґінь» in different
+  forms; in the app, ask the user to repeat when p < MIN_P (already implemented).
+
+### Conclusions
+
+1. Among the baseline models, whisper-large-v3-turbo has the lowest WER (15.2 %) but
+   RTF 10.1 on CPU; w2v-bert-uk (WER 18.7 %, RTF 0.95) is the best quality/speed trade-off.
+2. The vocabulary prompt raised keyword recall of whisper-base from 21.2 % to 49.5 %,
+   but WER fell by only 1 pp and insertions doubled (18 → 40).
+3. Fine-tuning whisper-base with a frozen encoder on 65 recordings (2.6 min of speech)
+   reduced test WER from 60.8 % to 4.5 % (95 % CI 2.0–7.3 %), raised KWR to 94.9 % and
+   intent accuracy to 96.7 %, with no catastrophic forgetting (control WER 50.9 % → 48.2 %).
+4. Test phrases coincide with training phrases, so this result reflects generalisation
+   to new voices, not to new phrases: in the live test all 5 scenario commands were
+   recognised correctly, but only 3 of 5 new formulations, and all three analysed errors
+   contain fragments of memorised training phrases.
+5. In experiment E13 the dialect model reduced WER compared to plain whisper-small from
+   33.1 % to 22.4 % at the same size, but my fine-tuned whisper-base (4.5 %) was better on
+   scenario phrases.
+6. Compared to the forecast: the WER of whisper-base (60.8 %) and large-v3-turbo (15.2 %)
+   fell within the predicted ranges, w2v-bert-uk was better than expected (18.7 %); the
+   harder test speaker was s02, not s05 (fast second take mattered more than clipping);
+   fine-tuning reduced WER by 56 pp instead of the predicted 10–20 pp because the test
+   phrases were seen during training.
 
 ## Use of AI assistants
 
