@@ -1,0 +1,40 @@
+@startuml
+title handle() - processing one voice command (variant 4)
+skinparam shadowing false
+
+actor User
+participant "Gradio UI\n(app.py)" as UI
+participant "handle()\n(app.py)" as H
+participant "transcribe()\n(asr.py)" as T
+participant "librosa" as L
+participant "WhisperProcessor\n(proc)" as P
+participant "WhisperForConditionalGeneration\n(models/whisper-ft)" as M
+participant "predict()\n(intent.py)" as PR
+participant "clf: TfidfVectorizer\n+ LogisticRegression" as C
+database "eval/live_log.csv" as LOG
+
+User -> UI : record voice command
+UI -> H : handle(path)
+H -> T : transcribe(path)
+T -> L : librosa.load(path, sr=16000, mono=True)
+L --> T : audio
+T -> P : proc(audio, sampling_rate=16000)
+P --> T : input_features (log-mel 80 x 3000)
+T -> M : generate(feats, language="uk", task="transcribe",\nnum_beams=1, max_new_tokens=64)
+M --> T : token ids
+T -> P : batch_decode(ids, skip_special_tokens=True)
+P --> T : text
+T --> H : text, t_asr, dur
+H -> PR : predict(clf, text)
+PR -> C : predict_proba([text])\n(char_wb 2-4-grams)
+C --> PR : proba
+alt proba.max() >= MIN_P (0.30)
+  PR --> H : intent, p
+else proba.max() < MIN_P
+  PR --> H : "unknown", p
+end
+H -> H : RESPONSES.get(intent, RESPONSES["unknown"])
+H -> LOG : writerow([time, text, intent, p, t_asr, dur])
+H --> UI : text, "intent (p)", answer + timing
+UI --> User : show recognised text and response
+@enduml

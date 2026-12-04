@@ -1,0 +1,101 @@
+@startuml
+title Voice command recognition, variant 4 - components
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+storage "Databricks Volume" {
+  folder "lab5_audio_raw (voice messages)" as RAW
+  folder "models/whisper-ft (best epoch)" as FTDIR
+}
+
+cloud "Hugging Face Hub" {
+  node "openai/whisper-base" as HB
+  node "openai/whisper-large-v3-turbo" as HT
+  node "Yehor/w2v-bert-uk" as W2V
+  node "openai/whisper-small" as HS
+  node "KSE-RESEARCH-Group/whisper-small-ukr-dialects" as DIAL
+}
+
+package "Stage 1: model adaptation" {
+  [import_audio.py] as IMP
+  [audio_stats.py] as STATS
+  [asr_eval.py\nevaluate(), summary()] as EVAL
+  [error_analysis.py] as ERR
+  [finetune.py] as FT
+  [eval_final.py] as FIN
+  [experiment.py (E13)] as EXP
+}
+
+package "Stage 2: command recognition" {
+  [app.py\nhandle() + Gradio] as APP
+  [asr.py\nload_asr(), transcribe()] as ASR
+  [intent.py\ntrain_intent_model(), predict()] as INT
+}
+
+package "Shared" {
+  [config.py] as CFG
+  [metrics.py\nnormalize(), utt_errors(), bootstrap_ci()] as MET
+}
+
+file "data/commands.csv\ndata/lexicon.csv\ndata/control.csv" as SCEN
+file "data/metadata.csv" as META
+file "data/dataset.csv\n(train / val / test)" as DS
+file "eval/asr_baseline.csv" as BASE
+file "eval/asr_prompt.csv\neval/keywords.csv" as PRM
+file "eval/train_log.csv" as LOG
+file "eval/asr_final.csv\neval/control.csv" as FINAL
+file "eval/experiment_e13.csv" as E13
+file "eval/intents.csv" as INTS
+file "eval/live_log.csv" as LIVE
+
+RAW --> IMP
+SCEN --> IMP
+IMP --> META
+META --> STATS
+STATS --> DS
+DS --> EVAL
+EVAL --> BASE
+BASE --> ERR
+ERR --> PRM
+DS --> FT
+FT --> FTDIR
+FT --> LOG
+FTDIR --> FIN
+BASE --> FIN
+PRM --> FIN
+FIN --> FINAL
+FINAL --> EXP
+EXP --> E13
+FINAL --> INT
+INT --> INTS
+SCEN --> INT
+
+EVAL ..> ASR : uses
+ERR ..> ASR : uses (prompt)
+FIN ..> ASR : uses
+EXP ..> ASR : uses
+APP --> ASR
+APP --> INT
+APP --> LIVE
+ASR ..> FTDIR : loads
+ASR ..> HB
+ASR ..> HT
+ASR ..> W2V
+ASR ..> HS
+ASR ..> DIAL
+FT ..> HB : starts from
+
+note right of FT
+  FT_MODEL = openai/whisper-base
+  FREEZE_ENCODER = True
+  LR = 3e-5, EPOCHS = 8, BATCH = 8
+end note
+
+note right of INT
+  MIN_P = 0.30
+end note
+
+note bottom of CFG
+  all modules import config.py and metrics.py
+end note
+@enduml
