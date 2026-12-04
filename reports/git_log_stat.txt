@@ -1,0 +1,316 @@
+commit cc992bcb868f06511c8e5207e8c6afb8b1eb5879
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:17
+
+    chore: initialize project structure and .gitignore
+
+ .gitignore               | 6 ++++++
+ docs/.gitkeep            | 0
+ eval/.gitkeep            | 0
+ reports/figures/.gitkeep | 0
+ 4 files changed, 6 insertions(+)
+
+commit 881540365fd1859e4fac0ca3bccdf148ab209a42
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:21
+
+    chore: add project dependencies
+
+ requirements.txt | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit 891853f42e57321ef9b489f7ea58b11947e51b59
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:22
+
+    feat: add variant 4 configuration
+
+ src/config.py | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 9580d7ca3a652b68db7208c2539af0ad62dd9625
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:32
+
+    data: add voice command scenario
+
+ data/commands.csv | 31 +++++++++++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+commit a0045d7a7caa96776c4270d2cef2d76f083e5b54
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:32
+
+    data: add dialect lexicon and control phrases
+
+ data/control.csv | 11 +++++++++++
+ data/lexicon.csv |  9 +++++++++
+ 2 files changed, 20 insertions(+)
+
+commit 0d889052207f3641e645769e799a49dfe1205b29
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:33
+
+    data: add app responses
+
+ data/responses.json | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 264132a90d9e45d9c75c41d68a0796a2746a0fc7
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:37
+
+    feat(step-1): add project structure and command scenario
+
+ README.md | 24 ++++++++++++++++++++++++
+ 1 file changed, 24 insertions(+)
+
+commit 3e9b8663fd38d117bf0cca9a7a419c5ddf1a7987
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 13:43
+
+    feat(step-1): add project structure and command scenario
+
+ README.md | 36 ++++++++++++++++++++++++++++++++++++
+ 1 file changed, 36 insertions(+)
+
+commit e98c0085a36b8ec178a4e96e47e02135b6d7fe4d
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:19
+
+    feat: add messenger audio import script
+
+ src/import_audio.py | 52 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 52 insertions(+)
+
+commit 3db0efc467ab9c322796fc785c9e1904ec437fd6
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:20
+
+    chore: set test speakers to s02 and s05
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d4204f2df2dd7223877f07aea07b9f578e4f089e
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:23
+
+    refactor: remove comments from import script and config
+
+ data/metadata.csv   | 181 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/config.py       |  16 ++---
+ src/import_audio.py |  19 +++---
+ 3 files changed, 198 insertions(+), 18 deletions(-)
+
+commit c1a0dc0be897adb8ba1bbead0e3439fae5af53ee
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:26
+
+    data(step-2): add speaker recordings metadata
+
+ data/speakers.csv | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 76b5b20d9590879b8b8a07de87adfc1c19861610
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:38
+
+    feat: add audio statistics script
+
+ src/audio_stats.py | 66 ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 66 insertions(+)
+
+commit 4d347d20ae8bf91f0d35f60ab843be7c104648ea
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:44
+
+    fix: correct s03 phrase alignment and restore README
+
+ README.md                                   |  46 ++++++-
+ data/dataset.csv                            | 181 ++++++++++++++++++++++++++++
+ data/metadata.csv                           |  49 ++++----
+ reports/figures/01_audio_stats.png          | Bin 0 -> 35121 bytes
+ reports/figures/02_spectrogram.png          | Bin 0 -> 121360 bytes
+ reports/figures/02b_spectrogram_compare.png | Bin 0 -> 228300 bytes
+ src/import_audio.py                         |  17 +--
+ 7 files changed, 258 insertions(+), 35 deletions(-)
+
+commit 2ac2131461e8f3db2863444fa98f81b4e8052dd3
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 17:47
+
+    feat(step-3): add audio analysis and forecast
+
+ README.md                                   |  14 +++++-
+ data/dataset.csv                            |  65 +++++++++++++++-------------
+ reports/figures/01_audio_stats.png          | Bin 35121 -> 38441 bytes
+ reports/figures/02b_spectrogram_compare.png | Bin 228300 -> 177742 bytes
+ src/audio_stats.py                          |   2 +-
+ 5 files changed, 50 insertions(+), 31 deletions(-)
+
+commit 9cd05467cd542d83d0e147322b3f872d38dc18f0
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 18:01
+
+    feat: add ASR metrics module
+
+ src/metrics.py | 40 ++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 40 insertions(+)
+
+commit 2bf710c30113f32b21e404b041e5b6cd5ba1cb14
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 18:01
+
+    feat: add ASR model wrapper
+
+ src/asr.py | 54 ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 54 insertions(+)
+
+commit 04d9b670070f7fe8440ee1f927a766e6e45731d4
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 18:02
+
+    feat: add baseline evaluation script
+
+ src/asr_eval.py | 71 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 71 insertions(+)
+
+commit cc19ee5b3323ef91cb8e5bc3df49d39cd5201036
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 18:11
+
+    fix: load ASR models in float32 on CPU
+
+ src/asr.py | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit c8bec93adbe1d94a68cfc2bc4e247c2bd32e3c39
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 19:16
+
+    feat: add error analysis and prompt evaluation script
+
+ eval/asr_baseline.csv             | 271 ++++++++++++++++++++++++++++++++++++++
+ eval/asr_baseline_summary.csv     |   4 +
+ reports/figures/03_wer_models.png | Bin 0 -> 43778 bytes
+ reports/figures/04_wer_rtf.png    | Bin 0 -> 31011 bytes
+ src/error_analysis.py             |  59 +++++++++
+ 5 files changed, 334 insertions(+)
+
+commit 2e9fb8f8092645f8dd2883cecfa8b7166e38da95
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 19:21
+
+    feat(step-5): add error analysis and vocabulary prompt
+
+ eval/asr_prompt.csv             |  91 ++++++++++++++++++++++++++++++++++++++++
+ eval/keywords.csv               |  41 ++++++++++++++++++
+ reports/figures/05_keywords.png | Bin 0 -> 66382 bytes
+ 3 files changed, 132 insertions(+)
+
+commit 85ee37b5822919fa8a0dce9f47c36a30e519daa3
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 19:28
+
+    chore: store fine-tuned model in Databricks volume
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit bffa242520890072bca619febe45190862cc0b05
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 19:28
+
+    feat: add fine-tuning script
+
+ src/finetune.py | 111 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 111 insertions(+)
+
+commit 1b76b54fc38672b3e97d5f3b19e447dd81fe58a5
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 19:55
+
+    feat: add final evaluation script
+
+ eval/train_log.csv                     |  10 +++++++
+ reports/figures/06_learning_curves.png | Bin 0 -> 70422 bytes
+ src/eval_final.py                      |  52 +++++++++++++++++++++++++++++++++
+ 3 files changed, 62 insertions(+)
+
+commit aab90bba68fa2608fb1505f08cdc01609ee0e23b
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 20:00
+
+    feat: add E13 dialect model experiment
+
+ eval/asr_final.csv                  | 271 ++++++++++++++++++++++++++++++++++++
+ eval/asr_final_summary.csv          |   4 +
+ eval/control.csv                    |  41 ++++++
+ reports/figures/07_before_after.png | Bin 0 -> 48546 bytes
+ src/experiment.py                   |  39 ++++++
+ 5 files changed, 355 insertions(+)
+
+commit 4aa1e56a7933a246b890f159fcc902af0f1197c1
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   03.12.2026 20:20
+
+    feat(step-7): add post-finetuning evaluation and E13 experiment
+
+ eval/experiment_e13.csv                   | 361 ++++++++++++++++++++++++++++++
+ eval/experiment_e13_summary.csv           |   5 +
+ reports/figures/07b_e13_dialect_model.png | Bin 0 -> 47742 bytes
+ 3 files changed, 366 insertions(+)
+
+commit ba2e9aa80e4d4060bce797c88b594b2cd7f22d83
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:16
+
+    feat: add intent classifier
+
+ eval/intents.csv               | 361 +++++++++++++++++++++++++++++++++++++++++
+ reports/figures/08_intents.png | Bin 0 -> 120000 bytes
+ src/intent.py                  |  54 ++++++
+ 3 files changed, 415 insertions(+)
+
+commit f6c53913cc900b6167575dc034c48298f284c73c
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:17
+
+    feat: add Gradio demo app
+
+ src/app.py | 40 ++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 40 insertions(+)
+
+commit cecf0546ca57c53a9fc5b383c74eaab5ddd667eb
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:35
+
+    feat(step-8): add intent classifier and demo app
+
+ .gradio/certificate.pem                            |  31 +++++++++++++++++++++
+ .../Voice command/8cf832169a3a4d1c0963/audio.wav   | Bin 0 -> 322854 bytes
+ .gradio/flagged/dataset1.csv                       |   4 +++
+ eval/live_log.csv                                  |  14 ++++++++++
+ 4 files changed, 49 insertions(+)
+
+commit 1354e06f542a0198112cc3498fb6d0764b76b6bd
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:36
+
+    docs(step-9): add error analysis and conclusions
+
+ README.md | 56 +++++++++++++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 55 insertions(+), 1 deletion(-)
+
+commit 182447beb819bdaee348ebd78b76fc0672401190
+Author: roksolana-shendiukh <roksolana.shendiukh@gmail.com>
+Date:   04.12.2026 06:41
+
+    docs: add UML component and sequence diagrams
+
+ docs/uml_components.puml           | 101 +++++++++++++++++++++++++++++++++++++
+ docs/uml_sequence.puml             |  40 +++++++++++++++
+ reports/figures/uml_components.png | Bin 0 -> 91558 bytes
+ reports/figures/uml_sequence.png   | Bin 0 -> 50626 bytes
+ 4 files changed, 141 insertions(+)

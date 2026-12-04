@@ -1,0 +1,32 @@
+cc992bc 2026-12-03 13:17 +     0 min chore: initialize project structure and .gitignore
+8815403 2026-12-03 13:21 +     4 min chore: add project dependencies
+891853f 2026-12-03 13:22 +     5 min feat: add variant 4 configuration
+9580d7c 2026-12-03 13:32 +    14 min data: add voice command scenario
+a0045d7 2026-12-03 13:32 +    15 min data: add dialect lexicon and control phrases
+0d88905 2026-12-03 13:33 +    15 min data: add app responses
+264132a 2026-12-03 13:37 +    20 min feat(step-1): add project structure and command scenario
+3e9b866 2026-12-03 13:43 +    26 min feat(step-1): add project structure and command scenario
+e98c008 2026-12-03 17:19 +   241 min feat: add messenger audio import script
+3db0efc 2026-12-03 17:20 +   242 min chore: set test speakers to s02 and s05
+d4204f2 2026-12-03 17:23 +   246 min refactor: remove comments from import script and config
+c1a0dc0 2026-12-03 17:26 +   248 min data(step-2): add speaker recordings metadata
+76b5b20 2026-12-03 17:38 +   260 min feat: add audio statistics script
+4d347d2 2026-12-03 17:44 +   267 min fix: correct s03 phrase alignment and restore README
+2ac2131 2026-12-03 17:47 +   270 min feat(step-3): add audio analysis and forecast
+9cd0546 2026-12-03 18:01 +   283 min feat: add ASR metrics module
+2bf710c 2026-12-03 18:01 +   284 min feat: add ASR model wrapper
+04d9b67 2026-12-03 18:02 +   284 min feat: add baseline evaluation script
+cc19ee5 2026-12-03 18:11 +   294 min fix: load ASR models in float32 on CPU
+c8bec93 2026-12-03 19:16 +   359 min feat: add error analysis and prompt evaluation script
+2e9fb8f 2026-12-03 19:21 +   363 min feat(step-5): add error analysis and vocabulary prompt
+85ee37b 2026-12-03 19:28 +   370 min chore: store fine-tuned model in Databricks volume
+bffa242 2026-12-03 19:28 +   371 min feat: add fine-tuning script
+1b76b54 2026-12-03 19:55 +   398 min feat: add final evaluation script
+aab90bb 2026-12-03 20:00 +   403 min feat: add E13 dialect model experiment
+4aa1e56 2026-12-03 20:20 +   423 min feat(step-7): add post-finetuning evaluation and E13 experiment
+ba2e9aa 2026-12-04 06:16 +  1019 min feat: add intent classifier
+f6c5391 2026-12-04 06:17 +  1019 min feat: add Gradio demo app
+cecf054 2026-12-04 06:35 +  1038 min feat(step-8): add intent classifier and demo app
+1354e06 2026-12-04 06:36 +  1038 min docs(step-9): add error analysis and conclusions
+182447b 2026-12-04 06:41 +  1043 min docs: add UML component and sequence diagrams
+Total duration: 17.4 h, commits: 31
